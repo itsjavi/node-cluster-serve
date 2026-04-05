@@ -1,7 +1,7 @@
 {
   "name": "node-cluster-serve",
   "version": "0.9.0",
-  "description": "Run a Node.js serve() function with optional node:cluster workers, graceful shutdown, and worker restart limits.",
+  "description": "Wrap a Node.js serve function with resolved runtime context (host, port, mode), optional node:cluster workers, graceful shutdown, and restart limits.",
   "keywords": [
     "graceful-shutdown",
     "http-server",

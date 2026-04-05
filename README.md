@@ -1,9 +1,9 @@
 # node-cluster-serve
 
-Run a Node.js `serve` function in single-process or `node:cluster` mode with graceful shutdown and
-worker restart limits.
+Wrap a Node.js `serve` function with resolved runtime context (`host`, `port`, `mode`, etc.),
+optional `node:cluster` workers, graceful shutdown, and worker restart limits.
 
-- **Library:** `runServeFunction` — you pass `serve`; the library does not load a file path.
+- **Library:** `runServeFunction` resolves runtime context and calls the passed `serve` function.
 - **CLI:** `node-cluster-serve` resolves a module path, `import()`s it, and passes `default` as
   `serve`.
 
